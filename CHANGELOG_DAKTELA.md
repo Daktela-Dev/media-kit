@@ -11,7 +11,7 @@ This file records the changes Daktela carries on top of [upstream media-kit](htt
 
 ## daktela-1.2.6+2
 
-- Base `media_kit_libs_windows_audio` on the published `1.0.9` package to restore the previous Windows x64 packaging. Its CMake declares a single archive URL, which the native dependency audit can resolve correctly.
+- Base `media_kit_libs_windows_audio` on the published `1.0.9` package to restore the previous Windows x64 packaging. The published `CMakeLists.txt` matches upstream commit [`b4be482`](https://github.com/media-kit/media-kit/commit/b4be48244ddbed5ab11ab9f5beb598204b081087) and declares a single archive URL that the native dependency audit can resolve correctly.
 - Reuse the tested `libmpv-win-x64-652a1dd-daktela.1.7z` archive from `daktela-1.2.6+1`. The archive and extracted DLL match the SHA-256 values listed below.
 
 ## daktela-1.2.6+1
