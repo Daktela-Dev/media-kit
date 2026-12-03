@@ -9,9 +9,10 @@ This file records the changes Daktela carries on top of [upstream media-kit](htt
 - Attach the tested Windows `.7z` to the GitHub Release for the same tag. Update the download URL and checksum together in the Windows package's `CMakeLists.txt`.
 - Use a clean Windows build after changing the archive. The Windows package reuses its `libmpv/` extraction directory when it already contains files.
 
-## Unreleased
+## daktela-1.2.6+2
 
-- Use the published Windows audio package 1.0.9 as the base for Daktela’s patched x64 libmpv. Its CMake uses the tested archive from daktela-1.2.6+1.
+- Base `media_kit_libs_windows_audio` on the published `1.0.9` package to restore the previous Windows x64 packaging. Its CMake declares a single archive URL, which the native dependency audit can resolve correctly.
+- Reuse the tested `libmpv-win-x64-652a1dd-daktela.1.7z` archive from `daktela-1.2.6+1`. The archive and extracted DLL match the SHA-256 values listed below.
 
 ## daktela-1.2.6+1
 
