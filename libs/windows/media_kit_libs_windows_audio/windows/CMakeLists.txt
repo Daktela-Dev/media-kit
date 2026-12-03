@@ -69,17 +69,16 @@ if(${FLUTTER_TARGET_PLATFORM} STREQUAL "windows-x64")
   set(LIBMPV "libmpv-win-x64-652a1dd-daktela.1.7z")
   set(LIBMPV_MD5 "1fec032299626b637429e645b35d00b8")
   set(LIBMPV_URL "https://github.com/Daktela-Dev/media-kit/releases/download/daktela-1.2.6%2B1/${LIBMPV}")
-  set(LIBMPV_SRC "${CMAKE_BINARY_DIR}/libmpv-${LIBMPV}")
 else()
   set(LIBMPV_ARCH "aarch64")
   set(LIBMPV "mpv-dev-aarch64-20251213-git-140ec21.7z")
   set(LIBMPV_MD5 "fc3c09cd5bed08db58f888460da9059f")
   set(LIBMPV_URL "https://github.com/media-kit/libmpv-win32-audio-cmake/releases/download/20251213/${LIBMPV}")
-  set(LIBMPV_SRC "${CMAKE_BINARY_DIR}/libmpv")
 endif()
 
 # Download location of the libmpv archive.
 set(LIBMPV_ARCHIVE "${CMAKE_BINARY_DIR}/${LIBMPV}")
+set(LIBMPV_SRC "${CMAKE_BINARY_DIR}/libmpv")
 
 download_and_verify(
   ${LIBMPV_URL}
