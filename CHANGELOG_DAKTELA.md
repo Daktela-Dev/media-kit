@@ -11,7 +11,7 @@ This file records the changes Daktela carries on top of [upstream media-kit](htt
 
 ## Unreleased
 
-- Use the explicit ARM64 audio archive URL so static dependency audits resolve the same archive as CMake.
+- Use the published Windows audio package 1.0.9 as the base for Daktela’s patched x64 libmpv. Its CMake uses the tested archive from daktela-1.2.6+1.
 
 ## daktela-1.2.6+1
 
