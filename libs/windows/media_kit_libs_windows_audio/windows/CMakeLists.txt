@@ -73,7 +73,7 @@ else()
   set(LIBMPV_ARCH "aarch64")
   set(LIBMPV "mpv-dev-aarch64-20251213-git-140ec21.7z")
   set(LIBMPV_MD5 "fc3c09cd5bed08db58f888460da9059f")
-  set(LIBMPV_URL "https://github.com/media-kit/libmpv-win32-audio-cmake/releases/download/20251213/${LIBMPV}")
+  set(LIBMPV_URL "https://github.com/media-kit/libmpv-win32-audio-cmake/releases/download/20251213/mpv-dev-aarch64-20251213-git-140ec21.7z")
 endif()
 
 # Download location of the libmpv archive.

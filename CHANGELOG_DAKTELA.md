@@ -9,6 +9,10 @@ This file records the changes Daktela carries on top of [upstream media-kit](htt
 - Attach the tested Windows `.7z` to the GitHub Release for the same tag. Update the download URL and checksum together in the Windows package's `CMakeLists.txt`.
 - Use a clean Windows build after changing the archive. The Windows package reuses its `libmpv/` extraction directory when it already contains files.
 
+## Unreleased
+
+- Use the explicit ARM64 audio archive URL so static dependency audits resolve the same archive as CMake.
+
 ## daktela-1.2.6+1
 
 - Bundle a patched `libmpv-2.dll` for Windows x64, built from [mpv `652a1dd`](https://github.com/mpv-player/mpv/commit/652a1dd90711839acdccc08004056d25514ef2d8) with [upstream fix `31d1def`](https://github.com/mpv-player/mpv/commit/31d1defb7a092277a5d726e592416a5b3dbe6b0c). If OpenAL fails to create a context, mpv logs the error, closes the audio device and exits initialization without dereferencing a null pointer.
