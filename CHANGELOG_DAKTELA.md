@@ -4,10 +4,15 @@ This file records the changes Daktela carries on top of [upstream media-kit](htt
 
 ## Versioning
 
-- Tags follow `daktela-<upstream media_kit version>+<n>`. Increment `n` for each Daktela patch release on the same upstream base. The packages keep their upstream versions in `pubspec.yaml`.
+- Windows audio releases use `daktela-<upstream Windows audio package version>+<n>`. Start at `+1` for each upstream package version and use the matching `<version>+<n>` in the Windows package's `pubspec.yaml`.
 - Daktela pins the tag in its Git override for `media_kit_libs_windows_audio`.
-- Attach the tested Windows `.7z` to the GitHub Release for the same tag. Update the download URL and checksum together in the Windows package's `CMakeLists.txt`.
+- When releasing a new Windows `.7z`, attach it to the GitHub Release for that tag and update the CMake download URL and checksum together. Releases that reuse an archive keep its published URL and checksum.
 - Use a clean Windows build after changing the archive. The Windows package reuses its `libmpv/` extraction directory when it already contains files.
+
+## daktela-1.0.9+1
+
+- Name the release after the Windows audio package and record the Daktela patch as version `1.0.9+1` in its `pubspec.yaml`.
+- Carry forward the Windows x64 packaging and tested libmpv from `daktela-1.2.6+2`. CMake downloads the existing DLL archive from `daktela-1.2.6+1`.
 
 ## daktela-1.2.6+2
 
