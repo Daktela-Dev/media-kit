@@ -66,7 +66,7 @@ endfunction()
 set(LIBMPV "libmpv-win-x64-652a1dd-daktela.1.7z")
 
 # Download URL & MD5 hash of the libmpv archive.
-set(LIBMPV_URL "https://github.com/Daktela-Dev/media-kit/releases/download/daktela-1.2.6%2B1/${LIBMPV}")
+set(LIBMPV_URL "https://github.com/Daktela-Dev/media-kit/releases/download/daktela-1.0.9%2B1/${LIBMPV}")
 set(LIBMPV_MD5 "1fec032299626b637429e645b35d00b8")
 
 # Download location of the libmpv archive.
